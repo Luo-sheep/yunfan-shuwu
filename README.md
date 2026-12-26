@@ -1,12 +1,10 @@
 # 云帆树屋 · 微积分Ⅰ
 
-<p align="center">
-  <a href="https://github.com/Luo-sheep/yunfan-shuwu/releases/latest/download/Yunfan-Calculus-I.pdf"><img src="download.svg" width="340" alt="点击下载最新版合订版 PDF"></a>
-  <br>
-  无需登录或解压。若浏览器打开了预览，点下载图标即可保存。
-  <br>
-  <a href="https://github.com/Luo-sheep/yunfan-shuwu/releases/latest/download/Yunfan-Calculus-I.pdf">看不到按钮？点这里直接下载 PDF</a>
-</p>
+<h2 align="center"><a href="https://github.com/Luo-sheep/yunfan-shuwu/releases/latest/download/Yunfan-Calculus-I.pdf">⬇ 下载最新版合订版 PDF（168 页）</a></h2>
+
+<p align="center">免费 · 无需登录或解压 · 若浏览器打开预览，点击下载图标即可保存</p>
+
+**真题标注版**　18 讲的例题和变式旁新增 36 处真题对照，标明学年、题号、整理卷页码和考点。练习为自编题。已有历年卷的同学，可以用[历年真题反查表](历年真题反查表.csv)按年份和题号查找讲义页。
 
 [讲义 CC BY-NC-SA 4.0 · 仅限非商业使用](LICENSE.md) ｜ [脚本 MIT](LICENSE-MIT) ｜ [署名与转载要求](LICENSE.md)
 
@@ -40,6 +38,7 @@ python -m pip install -r requirements.txt
 python -X utf8 源码/build.py
 python -X utf8 源码/check.py
 python -X utf8 源码/验算.py
+python -X utf8 源码/查题.py
 ~~~
 
 构建和检查均会重写 PDF 和生成的排版文件。请在源码目录修改单元 JSON、主题和各册模板。字体、绘图与第三方材料见[素材说明](源码/素材说明.md)。

@@ -35,8 +35,14 @@ def display(s):
  return re.sub(r'\$([^\n$]{27,62})\$。',lift,s)
 def figure(n,cap,w=85):return f'\n#align(center,image("../figures/{n}.svg",width:{w}%))\n#cap[{cap}]\n'
 def kicker(n,s):return f'#kick[第 {n} 讲　 /　 {s}]\n'
+refs=json.loads(read('题位.json'))
+def location(e):
+ return e['学年'].replace('–','–20')+' 学年 '+e['题号']+' · 第 '+e['页']+' 页'
 def q(n,k,title):
  s=clean(data[n][k]).replace('，把奇偶判断先唤醒。','。').replace('，。','。')
+ if k in 'MV':
+  e=refs[n+'-'+k]
+  return f'#concept[#tag[{n}-{k}　{title}]#h(1fr)#text(size:10pt,fill:blue)[真题对照　{location(e)}　/　{e["考点"]}]#linebreak(){s}]\n\n'
  return f'#concept[#tag[{n}-{k}　{title}]　{s}]\n\n'
 def history(n):
  h=hist[n]
@@ -86,6 +92,8 @@ def practice(n,ans):
  if ans and n=='13':groups=['ABC','FG','H']
  for j,group in enumerate(groups):
   s=('= '+n+'　'+title+'\n' if j==0 else kicker(n,title)+'#minihead['+{'CF':'方法选择与常规计算','GH':'综合题与挑战题','FG':'常规与综合','H':'挑战题详解','FGH':'常规、综合与挑战'}[group]+']\n')
+  if j==0:
+   s+='#text(size:10pt,fill:blue)[本讲真题对照　'+'　/　'.join(location(refs[n+'-'+k]) for k in 'MV')+']\n\n'
   for k in group:
    label=dict(zip('ABCFGH',['模仿','基础','方法选择','常规','综合','挑战']))[k]
    if ans:
@@ -129,7 +137,7 @@ def body(i):
  return read('06.typ')
 def front(i):
  intro=tips[i-1]
- if i==2:intro+='\n\n每讲选一个相关题型统计。样本为 2016–17 至 2025–26 学年的十套整理卷，同一年出现多次只计一套。表中选列三个题位，页码指整理卷 PDF。蓝底标出考过的学年。“整组”指共用分值，不能分摊到小问。'
+ if i==2:intro+='\n\n每讲选一个相关题型统计。样本为 2016–17 至 2025–26 学年的十套整理卷，同一年出现多次只计一套。页码指整理卷 PDF。例题与变式旁的“真题对照”标明相关考点的原卷位置，练习为原创。蓝底标出考过的学年。“整组”指共用分值，不能分摊到小问。'
  extra={1:'先读第 3 页。选好路线后，查看对应的日程页。做专项时，翻到最后一页查找题号。',5:'准备一张白纸。遮住公式，只看小标题，先写出你记得的条件。对照后只订正漏掉的部分。',6:'需要单独打印时，取本册第 3 至 7 页。第 8 页起是解析。各题分值和步骤分供自测使用。'}.get(i,'')
  note='\n#v(14mm)\n#mini[开始前]\n'+extra+'\n#v(12mm)\n#tag[复习记录]\n\n日期　　　　　　　　用时　　　　　　　　下次复习\n\n#line(length:100%,stroke:.6pt+rule)\n\n最需要重做的题号\n\n#line(length:100%,stroke:.6pt+rule)\n' if extra else ''
  return '#[\n#set par(leading:.66em,spacing:.74em)\n#outline(title:[目录],depth:1)\n]\n#v(9mm)\n#concept[#tag[阅读提示]　'+intro+']\n'+note
@@ -173,8 +181,7 @@ def build():
   sections.append('#[\n#show heading.where(level:1):it=>block(below:14pt)[#text(size:25pt,tag(it.body))]\n#show heading.where(level:2):it=>block(below:14pt,sticky:true)[#text(size:22pt,tag(it.body))]\n'+cover(i,True)+br+t+'\n]')
  if not sys.argv[1:] or '0' in sys.argv:
   intro='#outline(title:[全书目录],depth:1)\n#v(8mm)\n#step[想按题号查找？翻到第 3 页，每讲都有直达讲义、训练和解析的页码。]\n#v(6mm)\n'+'\n\n'.join(f'#lead([{j+1:02}　{t}],[{tips[j]}])' for j,t in enumerate(titles))
-  intro+='\n\n#concept[#tag[考情口径]　每讲选取相关题型，按 2016–17 至 2025–26 学年十套卷统计，同一学年只计一次。表中列举三个题位，页码指整理卷 PDF，蓝底表示考过，整组分值不拆给各小问。]\n'
+  intro+='\n\n#concept[#tag[考情口径]　每讲选取相关题型，按 2016–17 至 2025–26 学年十套卷统计，同一学年只计一次。“真题对照”指相关考点的原卷位置，例题和练习为原创。页码指整理卷 PDF，蓝底表示考过，整组分值不拆给各小问。]\n'
   t=cover(0)+br+intro+br+quick()+br+br.join(sections)
   save(0,t,t.count('#pagebreak()')+1)
 if __name__=='__main__':build()
-

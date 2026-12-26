@@ -8,20 +8,25 @@ errors=[];density=[]
 for i,p in enumerate(files,1):
  d=fitz.open(p)
  texts=[norm(q.get_text()) for q in d]
- assert len(d)==[7,79,24,45,6,10,168][i-1]
+ assert len(d)==[7,79,24,45,6,10,173][i-1]
  assert all(0<n<=len(d) and norm(t) in texts[n-1] for _,t,n in d.get_toc())
- links=[x['page']+1 for x in d[1].get_links() if 'uri' not in x]
+ links=[x['page']+1 for x in d[6 if i==7 else 1].get_links() if 'uri' not in x]
  assert links==[n for l,t,n in d.get_toc() if l==1],(p,links)
  if i==7:
-  nav=[x for x in d[2].get_links() if 'uri' not in x]
+  pre=read('../写在开始之前.md').split('---')
+  assert len(pre)==5
+  for j,part in enumerate(pre,1):
+   clean=norm(re.sub(r'<[^>]+>|[*#]','',part))
+   assert clean in texts[j],('序言文字',j+1)
+  nav=[x for x in d[7].get_links() if 'uri' not in x]
   assert len(nav)==54
   for j,link in enumerate(nav):
    n=f'{j//3:02}'
    dest=link['page']
    expected=['D','A','A'][j%3]
    assert link['nameddest']=='go'+str(j%3+2)+n and n+'-'+expected in texts[dest]
-   assert (10,88,111)[j%3]<=dest+1<(88,111,155)[j%3]
-   assert str(dest+1)==norm(d[2].get_textbox(link['from'])),(j,d[2].get_textbox(link['from']))
+   assert (15,93,116)[j%3]<=dest+1<(93,116,160)[j%3]
+   assert str(dest+1)==norm(d[7].get_textbox(link['from'])),(j,d[7].get_textbox(link['from']))
  for page in d:
   n=page.number+1;t=texts[n-1]
   assert '云帆树屋' in t and '仅限非商业使用' in t and any(x.get('uri')=='https://github.com/Luo-sheep/yunfan-shuwu' for x in page.get_links())

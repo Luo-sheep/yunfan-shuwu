@@ -1,8 +1,10 @@
 # 云帆树屋 · 微积分Ⅰ
 
-<h2 align="center"><a href="https://github.com/Luo-sheep/yunfan-shuwu/releases/latest/download/Yunfan-Calculus-I.pdf">⬇ 下载最新版合订版 PDF（168 页）</a></h2>
+<h2 align="center"><a href="https://github.com/Luo-sheep/yunfan-shuwu/releases/latest/download/Yunfan-Calculus-I.pdf">⬇ 下载最新版合订版 PDF（173 页）</a></h2>
 
 <p align="center">免费 · 无需登录或解压 · 若浏览器打开预览，点击下载图标即可保存</p>
+
+[写在开始之前](写在开始之前.md) · 序言见合订版第 2–6 页。
 
 **真题标注版**　18 讲的例题和变式旁新增 36 处真题对照，标明学年、题号、整理卷页码和考点。练习为自编题。已有历年卷的同学，可以用[历年真题反查表](历年真题反查表.csv)按年份和题号查找讲义页。
 
@@ -10,9 +12,9 @@
 
 **发现有人售卖这份免费资料？[提交疑似盗卖线索](https://github.com/Luo-sheep/yunfan-shuwu/issues/new?template=resale.yml)**　请提供商品链接或平台和商品编号。反馈会公开显示，请隐去个人信息，无需购买取证。
 
-面向电子科技大学大一学生的非官方期末复习资料。基础薄弱时，从第 01 册选一条路线。已经做过一轮题，可以直接从合订版第 3 页跳到薄弱单元，先闭卷做题，再对照解析。
+面向电子科技大学大一学生的非官方期末复习资料。基础薄弱时，从第 01 册选一条路线。已经做过一轮题，可以直接从合订版第 8 页跳到薄弱单元，先闭卷做题，再对照解析。
 
-**[打开 168 页合订版](PDF/微积分Ⅰ完整合订版.pdf)** · [六册分册](PDF/) · [编辑说明](源码/使用说明.md) · [纠错与贡献](CONTRIBUTING.md)
+**[打开 173 页合订版](PDF/微积分Ⅰ完整合订版.pdf)** · [六册分册](PDF/) · [编辑说明](源码/使用说明.md) · [纠错与贡献](CONTRIBUTING.md)
 
 | 分册 | 建议用法 |
 |---|---|

@@ -170,6 +170,19 @@ def quick():
 
 #step[第 01、08、14 讲末各有一页加练。X 是示范，Y 留给你先试，核对结果放在页尾。]
 '''
+def preface():
+ text=read('../写在开始之前.md').strip().replace('# 写在开始之前','= 写在开始之前')
+ text=re.sub(r'\*\*(.+?)\*\*',r'#tag[\1]',text)
+ text=re.sub(r'\*(.+?)\*',r'#emph[\1]',text)
+ text=text.replace('<div align="right">','#v(34pt)\n#align(right)[').replace('<br>','#linebreak()').replace('</div>',']')
+ parts=text.split('\n---\n')
+ assert len(parts)==5
+ pages=[]
+ for j,part in enumerate(parts):
+  style='#set text(size:13.5pt)\n#set par(leading:1.02em,spacing:1.52em,justify:true)\n'
+  top='' if j==0 else f'#kick[写在开始之前　 /　 0{j+1}]\n#v(6pt)\n'
+  pages.append('#block(width:100%)[\n'+style+top+part.strip()+'\n]')
+ return br.join(pages)
 def build():
  sections=[]
  for i in range(1,7):
@@ -180,8 +193,8 @@ def build():
   t=re.sub(r'(?m)^(=+) ',r'=\1 ',t)
   sections.append('#[\n#show heading.where(level:1):it=>block(below:14pt)[#text(size:25pt,tag(it.body))]\n#show heading.where(level:2):it=>block(below:14pt,sticky:true)[#text(size:22pt,tag(it.body))]\n'+cover(i,True)+br+t+'\n]')
  if not sys.argv[1:] or '0' in sys.argv:
-  intro='#outline(title:[全书目录],depth:1)\n#v(8mm)\n#step[想按题号查找？翻到第 3 页，每讲都有直达讲义、训练和解析的页码。]\n#v(6mm)\n'+'\n\n'.join(f'#lead([{j+1:02}　{t}],[{tips[j]}])' for j,t in enumerate(titles))
+  intro='#outline(title:[全书目录],depth:1)\n#v(8mm)\n#step[想按题号查找？翻到第 8 页，每讲都有直达讲义、训练和解析的页码。]\n#v(6mm)\n'+'\n\n'.join(f'#lead([{j+1:02}　{t}],[{tips[j]}])' for j,t in enumerate(titles))
   intro+='\n\n#concept[#tag[考情口径]　每讲选取相关题型，按 2016–17 至 2025–26 学年十套卷统计，同一学年只计一次。“真题对照”指相关考点的原卷位置，例题和练习为原创。页码指整理卷 PDF，蓝底表示考过，整组分值不拆给各小问。]\n'
-  t=cover(0)+br+intro+br+quick()+br+br.join(sections)
+  t=cover(0)+br+preface()+br+intro+br+quick()+br+br.join(sections)
   save(0,t,t.count('#pagebreak()')+1)
 if __name__=='__main__':build()

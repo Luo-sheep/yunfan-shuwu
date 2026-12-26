@@ -1,4 +1,5 @@
 #import "../主题.typ": *
+#set document(author: "云帆树屋", title: "微积分Ⅰ完整合订版", keywords: ("CC BY-NC-SA 4.0", "https://github.com/Luo-sheep/yunfan-shuwu"))
 #show: body => notes([微积分Ⅰ完整合订版],body)
 #v(24mm)
 #text(size:13pt,tag[微积分Ⅰ　 /　 期末复习系列])
@@ -15,7 +16,8 @@
 #align(center,image("../figures/14.svg",width:90%))
 #cap[从切点确定边界，沿旋转轴的垂直方向量半径。]
 
-#v(16mm)
+#v(4mm)
+#align(center)[#text(size:10pt)[云帆树屋免费发布，未经授权请勿售卖。#linebreak()#link("https://github.com/Luo-sheep/yunfan-shuwu")[#tag[github.com/Luo-sheep/yunfan-shuwu]]]]
 
 #pagebreak()
 #outline(title:[全书目录],depth:1)
@@ -66,7 +68,8 @@
 #align(center,image("../figures/00.svg",width:90%))
 #cap[从单位圆和绝对值开始，先找回读图的习惯。]
 
-#v(16mm)
+#v(4mm)
+#align(center)[#text(size:10pt)[云帆树屋免费发布，未经授权请勿售卖。#linebreak()#link("https://github.com/Luo-sheep/yunfan-shuwu")[#tag[github.com/Luo-sheep/yunfan-shuwu]]]]
 
 #pagebreak()
 
@@ -197,7 +200,8 @@
 #align(center,image("../figures/01.svg",width:90%))
 #cap[正切和正弦只差一点，放大后能看出三次项。]
 
-#v(16mm)
+#v(4mm)
+#align(center)[#text(size:10pt)[云帆树屋免费发布，未经授权请勿售卖。#linebreak()#link("https://github.com/Luo-sheep/yunfan-shuwu")[#tag[github.com/Luo-sheep/yunfan-shuwu]]]]
 
 #pagebreak()
 #kick[第 00 讲　 /　 教材 预备]
@@ -1968,7 +1972,8 @@ $g'(t)=2 f'(1+2 t)$，$g''(t)=4 f''(1+2 t)$，所以 $4<=g''<=12$。在 $[0,2]$ 
 #align(center,image("../figures/08.svg",width:90%))
 #cap[看一看图形两侧的有向面积，哪一组会相互抵消？]
 
-#v(16mm)
+#v(4mm)
+#align(center)[#text(size:10pt)[云帆树屋免费发布，未经授权请勿售卖。#linebreak()#link("https://github.com/Luo-sheep/yunfan-shuwu")[#tag[github.com/Luo-sheep/yunfan-shuwu]]]]
 
 #pagebreak()
 == 00　先把式子读对 <go300>
@@ -2375,7 +2380,8 @@ $g'(t)=2 f'(1+2 t)$，$g''(t)=4 f''(1+2 t)$，所以 $4<=g''<=12$。在 $[0,2]$ 
 #align(center,image("../figures/14A.svg",width:90%))
 #cap[把圆环的内外半径画在截面上，再核对积分。]
 
-#v(16mm)
+#v(4mm)
+#align(center)[#text(size:10pt)[云帆树屋免费发布，未经授权请勿售卖。#linebreak()#link("https://github.com/Luo-sheep/yunfan-shuwu")[#tag[github.com/Luo-sheep/yunfan-shuwu]]]]
 
 #pagebreak()
 == 00　先把式子读对 <go400>
@@ -3597,7 +3603,8 @@ $F'''(x)=f''(x)=12 x^2$。在 0 处展开到二阶，$F(1)=2 xi_1^2$，由 $F(1)
 #align(center,image("../figures/12.svg",width:90%))
 #cap[交换变量后，别忘记单独检查水平直线解。]
 
-#v(16mm)
+#v(4mm)
+#align(center)[#text(size:10pt)[云帆树屋免费发布，未经授权请勿售卖。#linebreak()#link("https://github.com/Luo-sheep/yunfan-shuwu")[#tag[github.com/Luo-sheep/yunfan-shuwu]]]]
 
 #pagebreak()
 #kick[最后 120 分钟　 /　00–20 分钟]
@@ -3705,7 +3712,8 @@ $F'''(x)=f''(x)=12 x^2$。在 0 处展开到二阶，$F(1)=2 xi_1^2$，由 $F(1)
 #align(center,image("../figures/14.svg",width:90%))
 #cap[同一区域平移后，哪一问的答案会改变？]
 
-#v(16mm)
+#v(4mm)
+#align(center)[#text(size:10pt)[云帆树屋免费发布，未经授权请勿售卖。#linebreak()#link("https://github.com/Luo-sheep/yunfan-shuwu")[#tag[github.com/Luo-sheep/yunfan-shuwu]]]]
 
 #pagebreak()
 

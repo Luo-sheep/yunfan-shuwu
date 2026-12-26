@@ -1,4 +1,5 @@
 #import "../主题.typ": *
+#set document(author: "云帆树屋", title: "05_考前最后两小时", keywords: ("CC BY-NC-SA 4.0", "https://github.com/Luo-sheep/yunfan-shuwu"))
 #show: body => notes([考前最后两小时],body)
 #v(24mm)
 #text(size:13pt,tag[微积分Ⅰ　 /　 期末复习系列])
@@ -15,7 +16,8 @@
 #align(center,image("../figures/12.svg",width:90%))
 #cap[交换变量后，别忘记单独检查水平直线解。]
 
-#v(16mm)
+#v(4mm)
+#align(center)[#text(size:10pt)[云帆树屋免费发布，未经授权请勿售卖。#linebreak()#link("https://github.com/Luo-sheep/yunfan-shuwu")[#tag[github.com/Luo-sheep/yunfan-shuwu]]]]
 
 #pagebreak()
 #[

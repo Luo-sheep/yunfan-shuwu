@@ -1,4 +1,5 @@
 #import "../主题.typ": *
+#set document(author: "云帆树屋", title: "06_原创模拟试卷及解析", keywords: ("CC BY-NC-SA 4.0", "https://github.com/Luo-sheep/yunfan-shuwu"))
 #show: body => notes([原创模拟试卷及解析],body)
 #v(24mm)
 #text(size:13pt,tag[微积分Ⅰ　 /　 期末复习系列])
@@ -15,7 +16,8 @@
 #align(center,image("../figures/14.svg",width:90%))
 #cap[同一区域平移后，哪一问的答案会改变？]
 
-#v(16mm)
+#v(4mm)
+#align(center)[#text(size:10pt)[云帆树屋免费发布，未经授权请勿售卖。#linebreak()#link("https://github.com/Luo-sheep/yunfan-shuwu")[#tag[github.com/Luo-sheep/yunfan-shuwu]]]]
 
 #pagebreak()
 #[

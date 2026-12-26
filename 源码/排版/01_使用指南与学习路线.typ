@@ -1,4 +1,5 @@
 #import "../主题.typ": *
+#set document(author: "云帆树屋", title: "01_使用指南与学习路线", keywords: ("CC BY-NC-SA 4.0", "https://github.com/Luo-sheep/yunfan-shuwu"))
 #show: body => notes([使用指南与学习路线],body)
 #v(24mm)
 #text(size:13pt,tag[微积分Ⅰ　 /　 期末复习系列])
@@ -15,7 +16,8 @@
 #align(center,image("../figures/00.svg",width:90%))
 #cap[从单位圆和绝对值开始，先找回读图的习惯。]
 
-#v(16mm)
+#v(4mm)
+#align(center)[#text(size:10pt)[云帆树屋免费发布，未经授权请勿售卖。#linebreak()#link("https://github.com/Luo-sheep/yunfan-shuwu")[#tag[github.com/Luo-sheep/yunfan-shuwu]]]]
 
 #pagebreak()
 #[

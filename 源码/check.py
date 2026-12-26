@@ -10,10 +10,10 @@ for i,p in enumerate(files,1):
  texts=[norm(q.get_text()) for q in d]
  assert len(d)==[7,79,24,45,6,10,168][i-1]
  assert all(0<n<=len(d) and norm(t) in texts[n-1] for _,t,n in d.get_toc())
- links=[x['page']+1 for x in d[1].get_links()]
+ links=[x['page']+1 for x in d[1].get_links() if 'uri' not in x]
  assert links==[n for l,t,n in d.get_toc() if l==1],(p,links)
  if i==7:
-  nav=d[2].get_links()
+  nav=[x for x in d[2].get_links() if 'uri' not in x]
   assert len(nav)==54
   for j,link in enumerate(nav):
    n=f'{j//3:02}'
@@ -24,6 +24,7 @@ for i,p in enumerate(files,1):
    assert str(dest+1)==norm(d[2].get_textbox(link['from'])),(j,d[2].get_textbox(link['from']))
  for page in d:
   n=page.number+1;t=texts[n-1]
+  assert '云帆树屋' in t and '仅限非商业使用' in t and any(x.get('uri')=='https://github.com/Luo-sheep/yunfan-shuwu' for x in page.get_links())
   assert t.endswith(str(n)+'/'+str(len(d))),(i,n,t[-20:])
   assert not re.search(r'�|□|TODO|待补|[A-Z]:\\|Codex|DSH|未完成',t)
   if any(not q[1] for s in page.get_texttrace() for q in s['chars'] if q[0]>32):errors.append((i,n,'缺字'))

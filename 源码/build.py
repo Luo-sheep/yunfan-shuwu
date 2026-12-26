@@ -117,7 +117,8 @@ def cover(i,combined=False):
 #text(size:13pt)[{line}]
 #v(1fr)
 {figure(img,notes[i],90)}
-#v(16mm)
+#v(4mm)
+#align(center)[#text(size:10pt)[云帆树屋免费发布，未经授权请勿售卖。#linebreak()#link("https://github.com/Luo-sheep/yunfan-shuwu")[#tag[github.com/Luo-sheep/yunfan-shuwu]]]]
 '''
 def body(i):
  if i==1:return read('01.typ')
@@ -133,7 +134,7 @@ def front(i):
  return '#[\n#set par(leading:.66em,spacing:.74em)\n#outline(title:[目录],depth:1)\n]\n#v(9mm)\n#concept[#tag[阅读提示]　'+intro+']\n'+note
 def save(i,s,expected):
  name=(f'{i:02}_'+titles[i-1]) if i else '微积分Ⅰ完整合订版'
- src='#import "../主题.typ": *\n#show: body => notes(['+name.split('_')[-1]+'],body)\n'+s
+ src='#import "../主题.typ": *\n#set document(author: "云帆树屋", title: "'+name+'", keywords: ("CC BY-NC-SA 4.0", "https://github.com/Luo-sheep/yunfan-shuwu"))\n#show: body => notes(['+name.split('_')[-1]+'],body)\n'+s
  f=P('排版')/(name+'.typ')
  write(f,src)
  try:pdf,w=typst.compile_with_warnings(str(f),root=os.getcwd())

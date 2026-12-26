@@ -1,4 +1,5 @@
 #import "../主题.typ": *
+#set document(author: "云帆树屋", title: "03_分层训练与实战题册", keywords: ("CC BY-NC-SA 4.0", "https://github.com/Luo-sheep/yunfan-shuwu"))
 #show: body => notes([分层训练与实战题册],body)
 #v(24mm)
 #text(size:13pt,tag[微积分Ⅰ　 /　 期末复习系列])
@@ -15,7 +16,8 @@
 #align(center,image("../figures/08.svg",width:90%))
 #cap[看一看图形两侧的有向面积，哪一组会相互抵消？]
 
-#v(16mm)
+#v(4mm)
+#align(center)[#text(size:10pt)[云帆树屋免费发布，未经授权请勿售卖。#linebreak()#link("https://github.com/Luo-sheep/yunfan-shuwu")[#tag[github.com/Luo-sheep/yunfan-shuwu]]]]
 
 #pagebreak()
 #[

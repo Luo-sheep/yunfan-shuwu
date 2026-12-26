@@ -16,12 +16,12 @@
  set par(leading:.94em,spacing:1.05em,justify:true)
  set page(paper:"a4",fill:paper,margin:(x:22mm,top:23mm,bottom:21mm),
  header:[#set text(size:9.5pt)
- #tag[微积分Ⅰ　 /　 期末复习] #h(1fr) #volume
+ #text(size:9pt,tag[云帆树屋])　/　微积分Ⅰ · 期末复习 #h(1fr) #volume
  #v(-4pt)
  #line(length:100%,stroke:.7pt+blue)],
  footer:context [#line(length:100%,stroke:.6pt+rule)
  #v(-4pt)
- #text(size:9pt)[微积分Ⅰ　　·　　电子科技大学历年期末卷研习]#h(1fr)#tag[#counter(page).display("1 / 1",both:true)]])
+ #text(size:9pt)[仅限非商业使用　·　CC BY-NC-SA 4.0　　#link("https://github.com/Luo-sheep/yunfan-shuwu")[#tag[免费获取原版]]]#h(1fr)#tag[#counter(page).display("1 / 1",both:true)]])
  show math.equation.where(block:true):set text(size:13.2pt)
  show heading.where(level:1): it=>block(above:9pt,below:14pt)[#text(size:21pt,tag(it.body))]
  show heading.where(level:2): it=>block(above:10pt,below:6pt,sticky:true)[#text(size:14pt,tag(it.body))]

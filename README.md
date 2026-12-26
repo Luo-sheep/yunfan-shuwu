@@ -1,5 +1,13 @@
 # 云帆树屋 · 微积分Ⅰ
 
+<p align="center">
+  <a href="https://github.com/Luo-sheep/yunfan-shuwu/releases/latest/download/Yunfan-Calculus-I.pdf"><img src="download.svg" width="340" alt="点击下载最新版合订版 PDF"></a>
+  <br>
+  无需登录或解压。若浏览器打开了预览，点下载图标即可保存。
+  <br>
+  <a href="https://github.com/Luo-sheep/yunfan-shuwu/releases/latest/download/Yunfan-Calculus-I.pdf">看不到按钮？点这里直接下载 PDF</a>
+</p>
+
 [讲义 CC BY-NC-SA 4.0 · 仅限非商业使用](LICENSE.md) ｜ [脚本 MIT](LICENSE-MIT) ｜ [署名与转载要求](LICENSE.md)
 
 面向电子科技大学大一学生的非官方期末复习资料。基础薄弱时，从第 01 册选一条路线。已经做过一轮题，可以直接从合订版第 3 页跳到薄弱单元，先闭卷做题，再对照解析。

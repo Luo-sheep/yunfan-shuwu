@@ -10,6 +10,8 @@
 
 [讲义 CC BY-NC-SA 4.0 · 仅限非商业使用](LICENSE.md) ｜ [脚本 MIT](LICENSE-MIT) ｜ [署名与转载要求](LICENSE.md)
 
+**发现有人售卖这份免费资料？[提交疑似盗卖线索](https://github.com/Luo-sheep/yunfan-shuwu/issues/new?template=resale.yml)**　请提供商品链接或平台和商品编号。反馈会公开显示，请隐去个人信息，无需购买取证。
+
 面向电子科技大学大一学生的非官方期末复习资料。基础薄弱时，从第 01 册选一条路线。已经做过一轮题，可以直接从合订版第 3 页跳到薄弱单元，先闭卷做题，再对照解析。
 
 **[打开 168 页合订版](PDF/微积分Ⅰ完整合订版.pdf)** · [六册分册](PDF/) · [编辑说明](源码/使用说明.md) · [纠错与贡献](CONTRIBUTING.md)

@@ -1,3 +1,4 @@
+from 署名 import sign
 from pathlib import Path as P
 import os
 os.chdir(P(__file__).resolve().parent)
@@ -12,6 +13,7 @@ plt.rcParams.update({'text.color':'#2C353D','axes.labelcolor':'#2C353D','xtick.c
 def save(n):
  plt.tight_layout()
  plt.savefig('figures/'+n+'.svg',metadata={'Date':None},bbox_inches='tight')
+ sign('figures/'+n+'.svg')
  plt.close()
 def axis(ax):
  ax.axhline(0,color='#5B9BD5',lw=.8)

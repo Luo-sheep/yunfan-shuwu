@@ -104,6 +104,7 @@ def cover(i,combined=False):
  line=sub[i-1] if i else '学习路线　 /　 讲义　 /　 训练　 /　 解析　 /　 冲刺　 /　 模拟'
  notes=['从切点确定边界，沿旋转轴的垂直方向量半径。','从单位圆和绝对值开始，先找回读图的习惯。','正切和正弦只差一点，放大后能看出三次项。','看一看图形两侧的有向面积，哪一组会相互抵消？','把圆环的内外半径画在截面上，再核对积分。','交换变量后，别忘记单独检查水平直线解。','同一区域平移后，哪一问的答案会改变？']
  img=['14','00','01','08','14A','12','14'][i]
+ if i==6:line+='  #text(size:8pt,fill:rgb("#788fa1"))[yfsw]'
  top=f'#heading(level:1)[{title}]' if combined else '#text(size:27pt,tag['+title+'])'
  return f'''#v(24mm)
 #text(size:13pt,tag[微积分Ⅰ　 /　 期末复习系列])

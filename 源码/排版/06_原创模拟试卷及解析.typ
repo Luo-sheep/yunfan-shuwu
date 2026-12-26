@@ -10,7 +10,7 @@
 #v(4mm)
 #text(size:27pt,tag[原创模拟试卷及解析])
 #v(6mm)
-#text(size:13pt)[120 分钟　　100 分　　选择、填空与解答]
+#text(size:13pt)[120 分钟　　100 分　　选择、填空与解答  #text(size:8pt,fill:rgb("#788fa1"))[yfsw]]
 #v(1fr)
 
 #align(center,image("../figures/14.svg",width:90%))
@@ -44,7 +44,7 @@
 #pagebreak()
 
 = 一　单项选择
-建议用时 120 分钟　 /　满分 100 分　 /　解答题请写出推导
+建议用时 120 分钟　 /　满分 100 分　 /　解答题请写出推导 #h(1fr)#text(size:8pt,fill:rgb("#788fa1"))[yfsw]
 
 姓名　＿＿＿＿＿　　　　用时　＿＿＿＿＿　　　　成绩　＿＿＿＿＿
 

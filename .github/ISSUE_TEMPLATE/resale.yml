@@ -1,0 +1,20 @@
+name: 疑似盗卖反馈
+description: 反馈疑似未经授权销售云帆树屋资料的商品
+title: "[疑似盗卖] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **反馈会公开显示。** 无需购买或联系卖家。请隐去姓名、电话、订单号、支付信息和链接中的个人标识。请只描述可核实的现象，维护者会核对来源与授权情况。
+  - type: textarea
+    id: listing
+    attributes:
+      label: 商品位置
+      description: 填写公开商品链接，或提供平台名称与商品编号。
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 你看到了哪些相同内容？
+      description: 可填写题号、插图、yfsw 字样、页码或发现日期。截图请先打码。

@@ -1,3 +1,4 @@
+from 署名 import sign
 import os,sys
 from pathlib import Path
 os.chdir(Path(__file__).resolve().parent)
@@ -28,3 +29,4 @@ ax.scatter([0,1],[0,1],s=10,color=n)
 for a,b,l in [(-.09,-.11,'O'),(1.03,1,'(1,1)'),(.14,.64,'y=x'),(.96,.48,'y=x^2'),(1.8,1.18,'x=2'),(2.24,-.09,'x'),(-.1,1.18,'y')]:ax.text(a,b,'$'+l+'$',fontsize=12)
 ax.axis('off');ax.set_aspect('equal');ax.set_xlim(-.13,2.36);ax.set_ylim(-.15,1.31)
 plt.savefig('figures/圆环.svg',bbox_inches='tight',pad_inches=.01)
+sign('figures/圆环.svg')

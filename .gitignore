@@ -1,0 +1,6 @@
+校对/
+.venv/
+__pycache__/
+*.pyc
+.env*
+*.zip

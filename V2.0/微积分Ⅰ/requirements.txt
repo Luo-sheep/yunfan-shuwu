@@ -1,0 +1,7 @@
+typst==0.15.2
+pymupdf
+numpy
+pillow
+sympy
+matplotlib
+playwright
